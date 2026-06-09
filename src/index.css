@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  /* PRIMARY FONT: Overrides the default font-sans across the entire app */
+  --font-sans: "Oswald", ui-sans-serif, system-ui, sans-serif;
+
+  /* SECONDARY FONT: Creates a clean utility class 'font-roboto' for body copy and data */
+  --font-roboto: "Roboto", sans-serif;
+}

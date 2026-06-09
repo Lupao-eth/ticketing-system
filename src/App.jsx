@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import Login from './login'; 
-import AdminDashboard from './admin/adminDashboard';
+import AdminDashboard from './admin/admindashboard';
 import TechnicianDashboard from './tech/techdashboard';
-import CreateTicket from './admin/createTicket';
+import CreateTicket from './admin/createticket';
 import TicketsList from './admin/ticketlist';
-import TicketOpen from './admin/ticketOpen'; 
+import TicketOpen from './admin/ticketopen'; 
 import Analytics from './admin/analytics';
 import UserManagement from './admin/usermanagement';
 import Settings from './admin/settings';
